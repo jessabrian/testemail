@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kindly RSVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="rsvp-container">
+        <h2>KINDLY RSVP</h2>
+        <p class="privacy-notice"><strong>Privacy Notice:</strong> We kindly ask that you keep this invitation private, as we will be celebrating our vows with only our closest loved ones.</p>
+        <p class="deadline">Please confirm your attendance through our RSVP form below on or before <span class="date">(June 30, 2026)</span></p>
+
+        <form action="https://formsubmit.co/yuumma012100@gmail.com" method="POST" class="rsvp-form">
+            
+            <input type="hidden" name="_subject" value="New Wedding RSVP Submission!">
+            <input type="hidden" name="_template" value="table">
+            
+            <h3>RSVP FORM</h3>
+
+            <div class="form-group">
+                <label for="name">What is your full name?*</label>
+                <input type="text" id="name" name="Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="connection">How do you know the couple?*</label>
+                <input type="text" id="connection" name="Connection to Couple" required>
+            </div>
+
+            <div class="form-group">
+                <label>Will you be attending our wedding celebration?*</label>
+                
+                <label class="radio-card">
+                    <input type="radio" name="Attendance" value="Yes absolutely!" required>
+                    <span class="radio-button-text">Yes absolutely!</span>
+                </label>
+
+                <label class="radio-card">
+                    <input type="radio" name="Attendance" value="Celebrating from afar">
+                    <span class="radio-button-text">Celebrating from afar</span>
+                </label>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Any message or questions to the couple</label>
+                <textarea id="message" name="Message" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Confirm My Attendance</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
